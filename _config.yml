@@ -19,7 +19,7 @@ gh_edit_branch: master
 gh_edit_source: .
 gh_edit_view_mode: edit
 
-logo: "/docs/images/hyland-alfresco-logos.png"
+logo: "/docs/images/africare.png"
 favicon_ico: "/docs/images/favicon.ico"
 
 defaults:
